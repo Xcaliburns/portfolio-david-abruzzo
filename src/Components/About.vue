@@ -119,7 +119,4 @@
   </section>
 </template>
 
-<style scoped>
-/* Import du fichier CSS séparé */
-@import '../styles/components/About.css';
-</style>
+<style scoped src="../styles/components/About.css"></style>

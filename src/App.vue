@@ -1,31 +1,23 @@
 <template>
   <div id="app">
-    <ConstructionBanner />
     <Navigation />
     <main class="main-content">
-      <router-view />
+      <router-view v-slot="{ Component, route }">
+        <transition name="page" mode="out-in">
+          <component :is="Component" :key="route.path" />
+        </transition>
+      </router-view>
     </main>
+    <footer class="site-footer">
+      <p>
+        Kootoapin Studio, prononcé comme « couteau à pain ». Fait à la main, avec Vue.
+      </p>
+    </footer>
   </div>
 </template>
 
 <script setup lang="ts">
 import Navigation from './Components/Navigation.vue'
-import ConstructionBanner from './Components/ConstructionBanner.vue'
-// App principal Vue 3
 </script>
 
-<style>
-/* Import du système de design global */
-@import './styles/global.css';
-
-/* Styles spécifiques à l'App */
-#app {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-}
-
-.main-content {
-  flex: 1;
-}
-</style>
+<style src="./styles/App.css"></style>

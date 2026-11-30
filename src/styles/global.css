@@ -1,102 +1,106 @@
 /* ========================================
-   SYSTÈME DE DESIGN - VARIABLES GLOBALES
+   SYSTEME VISUEL : carnet de croquis Kootoapin
+   Les noms de variables sont conserves pour
+   que les anciennes pages s'adaptent seules.
    ======================================== */
 
+@import url('https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Caveat:wght@500;700&display=swap');
+
 :root {
-  /* Palette de couleurs */
-  --color-primary: #3498db;
-  --color-primary-dark: #2980b9;
-  --color-primary-light: #5dade2;
-  
-  --color-secondary: #667eea;
-  --color-secondary-dark: #764ba2;
-  
-  --color-accent: #e74c3c;
-  --color-accent-dark: #c0392b;
-  
-  --color-text-primary: #2c3e50;
-  --color-text-secondary: #34495e;
-  --color-text-light: #7f8c8d;
-  --color-text-inverse: #ffffff;
-  
-  --color-background: #f8f9fa;
-  --color-background-secondary: #ffffff;
-  --color-background-dark: #2c3e50;
-  
-  --color-border: #dee2e6;
-  --color-border-light: #f1f3f4;
-  
-  /* Ombres */
-  --shadow-sm: 0 2px 4px rgba(0, 0, 0, 0.1);
-  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
-  --shadow-lg: 0 6px 12px rgba(0, 0, 0, 0.15);
-  --shadow-xl: 0 10px 25px rgba(0, 0, 0, 0.2);
-  
-  /* Gradients */
-  --gradient-primary: linear-gradient(135deg, var(--color-primary), var(--color-primary-dark));
-  --gradient-secondary: linear-gradient(135deg, var(--color-secondary), var(--color-secondary-dark));
-  --gradient-accent: linear-gradient(135deg, var(--color-accent), var(--color-accent-dark));
-  
+  /* Palette : 5 valeurs nommees */
+  --ink: #1b1d24;
+  --paper: #e9edf0;
+  --crust: #d4561f;
+  --pixel: #8fe388;
+  --night: #262345;
+
+  /* Compatibilite avec les anciennes pages */
+  --color-primary: #d4561f;
+  --color-primary-dark: #a9411a;
+  --color-primary-light: #e8794d;
+  --color-secondary: #262345;
+  --color-secondary-dark: #1b1a33;
+  --color-accent: #8fe388;
+  --color-accent-dark: #5fb85a;
+
+  --color-text-primary: #1b1d24;
+  --color-text-secondary: #3a3f4b;
+  --color-text-light: #6b7280;
+  --color-text-inverse: #f6f8f9;
+
+  --color-background: #e9edf0;
+  --color-background-secondary: #f6f8f9;
+  --color-background-dark: #262345;
+  --color-border: #c4ced6;
+  --color-border-light: #dce3e9;
+
+  /* Ombres : une seule, decalee comme un tampon */
+  --shadow-sm: 3px 3px 0 var(--ink);
+  --shadow-md: 4px 4px 0 var(--ink);
+  --shadow-lg: 6px 6px 0 var(--ink);
+  --shadow-xl: 8px 8px 0 var(--ink);
+
+  --gradient-primary: var(--crust);
+  --gradient-secondary: var(--night);
+  --gradient-accent: var(--pixel);
+
   /* Typographie */
-  --font-family-primary: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-  --font-family-secondary: 'Georgia', serif;
-  
-  --font-size-xs: 0.75rem;   /* 12px */
-  --font-size-sm: 0.875rem;  /* 14px */
-  --font-size-base: 1rem;    /* 16px */
-  --font-size-lg: 1.125rem;  /* 18px */
-  --font-size-xl: 1.25rem;   /* 20px */
-  --font-size-2xl: 1.5rem;   /* 24px */
-  --font-size-3xl: 2rem;     /* 32px */
-  --font-size-4xl: 2.5rem;   /* 40px */
-  
+  --font-family-primary: 'Bricolage Grotesque', system-ui, sans-serif;
+  --font-family-secondary: 'Caveat', cursive;
+
+  --font-size-xs: 0.8rem;
+  --font-size-sm: 0.9rem;
+  --font-size-base: 1.0625rem;
+  --font-size-lg: 1.2rem;
+  --font-size-xl: 1.4rem;
+  --font-size-2xl: 1.75rem;
+  --font-size-3xl: 2.4rem;
+  --font-size-4xl: clamp(3rem, 8vw, 6.5rem);
+
   --font-weight-normal: 400;
   --font-weight-medium: 500;
   --font-weight-semibold: 600;
-  --font-weight-bold: 700;
-  
-  --line-height-tight: 1.25;
-  --line-height-normal: 1.5;
-  --line-height-relaxed: 1.75;
-  
+  --font-weight-bold: 750;
+
+  --line-height-tight: 1.05;
+  --line-height-normal: 1.55;
+  --line-height-relaxed: 1.7;
+
   /* Espacements */
-  --spacing-xs: 0.25rem;   /* 4px */
-  --spacing-sm: 0.5rem;    /* 8px */
-  --spacing-md: 1rem;      /* 16px */
-  --spacing-lg: 1.5rem;    /* 24px */
-  --spacing-xl: 2rem;      /* 32px */
-  --spacing-2xl: 3rem;     /* 48px */
-  --spacing-3xl: 4rem;     /* 64px */
-  
-  /* Rayons de bordure */
-  --radius-sm: 4px;
-  --radius-md: 8px;
-  --radius-lg: 12px;
-  --radius-xl: 16px;
-  --radius-full: 50%;
-  
-  /* Transitions */
-  --transition-fast: 0.15s ease;
-  --transition-normal: 0.3s ease;
-  --transition-slow: 0.5s ease;
-  
-  /* Breakpoints (pour référence dans les media queries) */
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 5rem;
+
+  /* Rayons : presque droits, un seul arrondi repete */
+  --radius-sm: 2px;
+  --radius-md: 4px;
+  --radius-lg: 6px;
+  --radius-xl: 10px;
+  --radius-full: 999px;
+
+  --transition-fast: 0.15s ease-out;
+  --transition-normal: 0.3s cubic-bezier(0.2, 0.7, 0.2, 1);
+  --transition-slow: 0.6s cubic-bezier(0.2, 0.7, 0.2, 1);
+
   --breakpoint-sm: 640px;
   --breakpoint-md: 768px;
   --breakpoint-lg: 1024px;
-  --breakpoint-xl: 1280px;
-  
-  /* Z-index */
+
   --z-navigation: 100;
   --z-modal: 1000;
-  --z-tooltip: 1100;
 }
 
 /* ========================================
-   RESET ET STYLES DE BASE
+   BASE
    ======================================== */
 
-* {
+*,
+*::before,
+*::after {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -112,75 +116,57 @@ body {
   line-height: var(--line-height-normal);
   color: var(--color-text-primary);
   background-color: var(--color-background);
+  /* Quadrillage de carnet de croquis */
+  background-image:
+    linear-gradient(rgba(27, 29, 36, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(27, 29, 36, 0.055) 1px, transparent 1px);
+  background-size: 28px 28px;
   -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
 }
 
 /* ========================================
-   TYPOGRAPHIE GLOBALE
+   TYPOGRAPHIE
    ======================================== */
 
 h1, h2, h3, h4, h5, h6 {
   font-weight: var(--font-weight-bold);
   line-height: var(--line-height-tight);
   color: var(--color-text-primary);
+  letter-spacing: -0.02em;
+  font-variation-settings: 'opsz' 96;
   margin-bottom: var(--spacing-md);
 }
 
-h1 {
-  font-size: var(--font-size-4xl);
-  margin-bottom: var(--spacing-lg);
-}
-
-h2 {
-  font-size: var(--font-size-3xl);
-  margin-bottom: var(--spacing-lg);
-}
-
-h3 {
-  font-size: var(--font-size-2xl);
-  margin-bottom: var(--spacing-md);
-}
-
-h4 {
-  font-size: var(--font-size-xl);
-}
-
-h5 {
-  font-size: var(--font-size-lg);
-}
-
-h6 {
-  font-size: var(--font-size-base);
-}
+h1 { font-size: var(--font-size-4xl); margin-bottom: var(--spacing-lg); }
+h2 { font-size: var(--font-size-3xl); margin-bottom: var(--spacing-lg); }
+h3 { font-size: var(--font-size-2xl); }
+h4 { font-size: var(--font-size-xl); }
 
 p {
   margin-bottom: var(--spacing-md);
-  line-height: var(--line-height-normal);
+  max-width: 68ch;
 }
 
 /* ========================================
-   LIENS GLOBAUX
+   LIENS ET FOCUS
    ======================================== */
 
 a {
   color: var(--color-primary);
-  text-decoration: none;
-  transition: color var(--transition-normal);
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  transition: color var(--transition-fast);
 }
 
 a:hover {
   color: var(--color-primary-dark);
 }
 
-a:focus {
-  outline: 2px solid var(--color-primary);
-  outline-offset: 2px;
+:focus-visible {
+  outline: 3px solid var(--crust);
+  outline-offset: 3px;
 }
-
-/* ========================================
-   LISTES GLOBALES
-   ======================================== */
 
 ul, ol {
   padding-left: var(--spacing-xl);
@@ -192,13 +178,13 @@ li {
 }
 
 /* ========================================
-   CLASSES UTILITAIRES
+   UTILITAIRES
    ======================================== */
 
 .container {
-  max-width: 1200px;
+  max-width: 1120px;
   margin: 0 auto;
-  padding: 0 var(--spacing-md);
+  padding: 0 var(--spacing-lg);
 }
 
 .section {
@@ -207,6 +193,7 @@ li {
 
 .card {
   background: var(--color-background-secondary);
+  border: 2px solid var(--ink);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-md);
   padding: var(--spacing-xl);
@@ -215,108 +202,84 @@ li {
 
 .btn {
   display: inline-block;
-  padding: var(--spacing-md) var(--spacing-xl);
-  font-weight: var(--font-weight-medium);
+  padding: var(--spacing-sm) var(--spacing-lg);
+  font-weight: var(--font-weight-semibold);
   text-align: center;
-  border: none;
+  border: 2px solid var(--ink);
   border-radius: var(--radius-md);
+  background: var(--color-background-secondary);
+  color: var(--ink);
   cursor: pointer;
-  transition: all var(--transition-normal);
   text-decoration: none;
+  transition: transform var(--transition-fast), box-shadow var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+}
+
+.btn:hover {
+  transform: translate(-1px, -1px);
+  box-shadow: var(--shadow-md);
+  color: var(--ink);
+}
+
+.btn:active {
+  transform: translate(2px, 2px);
+  box-shadow: 0 0 0 var(--ink);
 }
 
 .btn-primary {
-  background: var(--gradient-primary);
-  color: var(--color-text-inverse);
+  background: var(--crust);
+  color: #fff;
 }
 
 .btn-primary:hover {
-  transform: translateY(-2px);
-  box-shadow: var(--shadow-lg);
+  color: #fff;
 }
 
 .btn-secondary {
   background: var(--color-background-secondary);
-  color: var(--color-text-primary);
-  border: 2px solid var(--color-border);
 }
 
-.btn-secondary:hover {
-  background: var(--color-primary);
-  color: var(--color-text-inverse);
-  border-color: var(--color-primary);
-}
-
-/* Grilles responsives */
-.grid {
-  display: grid;
-  gap: var(--spacing-lg);
-}
-
-.grid-2 {
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
-}
-
-.grid-3 {
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-}
-
-/* Espacements */
-.mb-sm { margin-bottom: var(--spacing-sm); }
-.mb-md { margin-bottom: var(--spacing-md); }
-.mb-lg { margin-bottom: var(--spacing-lg); }
-.mb-xl { margin-bottom: var(--spacing-xl); }
-
-.mt-sm { margin-top: var(--spacing-sm); }
-.mt-md { margin-top: var(--spacing-md); }
-.mt-lg { margin-top: var(--spacing-lg); }
-.mt-xl { margin-top: var(--spacing-xl); }
-
-/* Texte */
 .text-center { text-align: center; }
 .text-left { text-align: left; }
 .text-right { text-align: right; }
 
-.text-primary { color: var(--color-primary); }
-.text-secondary { color: var(--color-text-secondary); }
-.text-light { color: var(--color-text-light); }
+/* Annotation manuscrite, a utiliser avec parcimonie */
+.handwritten {
+  font-family: var(--font-family-secondary);
+  font-size: 1.4rem;
+  color: var(--crust);
+}
 
 /* ========================================
-   RESPONSIVE DESIGN
+   MOUVEMENT
+   ======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* ========================================
+   RESPONSIVE
    ======================================== */
 
 @media (max-width: 768px) {
   :root {
-    --font-size-4xl: 2rem;
-    --font-size-3xl: 1.75rem;
-    --font-size-2xl: 1.25rem;
+    --font-size-3xl: 2rem;
+    --font-size-2xl: 1.5rem;
   }
-  
-  .container {
-    padding: 0 var(--spacing-md);
-  }
-  
+
   .section {
     padding: var(--spacing-2xl) 0;
   }
-  
-  .card {
-    padding: var(--spacing-lg);
-  }
-  
-  .grid-2,
-  .grid-3 {
-    grid-template-columns: 1fr;
-  }
-}
 
-@media (max-width: 480px) {
   .container {
-    padding: 0 var(--spacing-sm);
-  }
-  
-  .btn {
-    padding: var(--spacing-sm) var(--spacing-lg);
-    font-size: var(--font-size-sm);
+    padding: 0 var(--spacing-md);
   }
 }

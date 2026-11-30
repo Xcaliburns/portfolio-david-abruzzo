@@ -238,7 +238,4 @@ const printCV = () => {
 }
 </script>
 
-<style scoped>
-/* Import du fichier CSS séparé */
-@import '../styles/components/CV.css';
-</style>
+<style scoped src="../styles/components/CV.css"></style>
