@@ -1,14 +1,11 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
-import { projects, type Category } from '../data/projects'
+import { categories, projects, type Category } from '../data/projects'
 
 export type FilterValue = 'all' | Category
 
 export const filterOptions: { value: FilterValue; label: string }[] = [
   { value: 'all', label: 'Tout' },
-  { value: 'jeu', label: 'Jeux du studio' },
-  { value: 'jam', label: 'Game jams' },
-  { value: 'educatif', label: 'Éducatifs' },
-  { value: 'web', label: 'Web' },
+  ...(Object.keys(categories) as Category[]).map((value) => ({ value, label: categories[value] })),
 ]
 
 // Filtre des projets et position du curseur du controle segmente
@@ -38,7 +35,8 @@ export function useProjectFilter() {
     if (!button) return
     indicatorStyle.value = {
       width: `${button.offsetWidth}px`,
-      transform: `translateX(${button.offsetLeft}px)`,
+      height: `${button.offsetHeight}px`,
+      transform: `translate(${button.offsetLeft}px, ${button.offsetTop}px)`,
     }
   }
 

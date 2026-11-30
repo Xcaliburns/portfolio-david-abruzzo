@@ -10,7 +10,7 @@
     </main>
     <footer class="site-footer">
       <p>
-        Kootoapin Studio, prononcé comme « couteau à pain ». Fait à la main, avec Vue.
+        David Abruzzo. Site écrit avec Vue 3, TypeScript et Vite.
       </p>
     </footer>
   </div>
