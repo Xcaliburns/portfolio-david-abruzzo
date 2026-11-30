@@ -61,8 +61,7 @@ export const projects: Project[] = [
     ],
     links: [
       { label: 'Voir le site', href: 'https://kootoapin-studio.pages.dev/' },
-      { label: 'Commandes Kitten Legends', href: 'https://kootoapin-studio.pages.dev/kitten-legends/commands' },
-      { label: 'Lis avec moi', href: 'https://kootoapin-studio.pages.dev/jeux/lis-avec-moi/' },
+      
     ],
   },
   {
