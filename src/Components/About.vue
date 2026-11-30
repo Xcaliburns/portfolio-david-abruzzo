@@ -86,7 +86,7 @@
         <div class="contact-info">
           <div class="contact-item">
             <span class="contact-label">📧 Email :</span> 
-            <a href="mailto:david.abruzzo@sfr.fr">david.abruzzo@sfr.fr</a>
+            <a href="mailto:davidabruzzogames@gmail.com">davidabruzzogames@gmail.com</a>
           </div>
           <div class="contact-item">
             <span class="contact-label">📱 Téléphone :</span> 

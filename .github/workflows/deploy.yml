@@ -45,6 +45,10 @@ jobs:
     - name: Build application
       run: npm run build
     
+    # Étape 4b: Repli pour le routeur Vue (GitHub Pages renvoie 404.html sur une URL inconnue)
+    - name: Add SPA fallback
+      run: cp dist/index.html dist/404.html
+    
     # Étape 5: Configurer les pages GitHub
     - name: Setup Pages
       uses: actions/configure-pages@v4

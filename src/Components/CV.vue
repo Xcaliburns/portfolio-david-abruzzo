@@ -11,8 +11,8 @@
         <p class="cv-subtitle">Développeur Logiciel C# / .NET</p>
         <p class="location">Grand Est / Luxembourg</p>
         <div class="contact-info">
-          <span>� 06 19 86 20 66</span>
-          <span>�📧 david.abruzzo@sfr.fr</span>
+          <span>06 19 86 20 66</span>
+          <span>📧 davidabruzzogames@gmail.com</span>
           <span>💼 <a href="https://www.linkedin.com/in/david-abruzzo-39a145101" target="_blank">LinkedIn</a></span>
           <span>🔗 <a href="https://github.com/Xcaliburns" target="_blank">GitHub</a></span>
           <span>🎥 <a href="https://www.youtube.com/@davidabruzzo7327" target="_blank">YouTube</a></span>
@@ -126,7 +126,7 @@
       </section>
 
       <section class="cv-section">
-        <h2>� Expériences</h2>
+        <h2>Expériences</h2>
         
         <div class="experience-item">
           <h3>Développeur C# / .NET – Projets pédagogiques OpenClassrooms</h3>
@@ -169,40 +169,34 @@
       </section>
 
       <section class="cv-section">
-        <h2>�🚀 Projets Principaux</h2>
+        <h2>🚀 Projets Principaux</h2>
         
         <div class="project">
-          <h3>🎮 Jeu Unity 2D – Game Jam</h3>
-          <p class="project-description">
-            Développement d'un jeu complet avec Unity et C# dans le cadre d'une Game Jam. 
-            Gestion des animations, logique de gameplay et publication sur itch.io.
-          </p>
-          <p class="technologies"><strong>Technologies :</strong> Unity, C#, Animation 2D</p>
-          <p class="project-link">
-            <strong>Lien :</strong> 
-            <a href="https://www.youtube.com/watch?v=KUJCyjT9TX4" target="_blank">
-              Voir la vidéo de démonstration
-            </a>
-          </p>
+          <h3>Application de suivi de patients en microservices</h3>
+          <p class="project-description">Projet de fin de parcours OpenClassrooms. Quatre services .NET 8 derrière une passerelle Ocelot : patients (SQL Server), notes des praticiens (MongoDB) et calcul du risque de diabète, avec une interface Razor Pages. Authentification JWT et rôles avec Identity, cache des réponses dans la passerelle, orchestration avec Docker Compose.</p>
+          <p class="technologies"><strong>Technologies :</strong> .NET 8, C#, ASP.NET Core, Ocelot, JWT, Identity, Entity Framework Core, SQL Server, MongoDB, Docker Compose</p>
+          <p class="project-link"><a href="https://github.com/Xcaliburns/MedilaboSolutions" target="_blank" rel="noopener noreferrer">Code source</a> · <a href="https://www.youtube.com/watch?v=z5jchojtsHA" target="_blank" rel="noopener noreferrer">Vidéo de soutenance</a></p>
         </div>
 
         <div class="project">
-          <h3>🧠 API sécurisée en .NET</h3>
-          <p class="project-description">
-            Projet OpenClassrooms : développement d'une API REST avec authentification JWT, 
-            implémentation de tests unitaires (xUnit, MOQ), et mise en place de CI/CD avec GitHub Actions.
-          </p>
-          <p class="technologies"><strong>Technologies :</strong> .NET, JWT, xUnit, MOQ, GitHub Actions</p>
+          <h3>Express Voitures : gestion d'un parc automobile</h3>
+          <p class="project-description">Application web ASP.NET Core MVC pour un revendeur : catalogue de véhicules, réparations, envoi de photos, accès réservé par rôles et formulaires accessibles. Logique métier couverte par des tests unitaires.</p>
+          <p class="technologies"><strong>Technologies :</strong> .NET 8, C#, ASP.NET Core MVC, Razor, Identity, Entity Framework Core, SQL Server, xUnit, Moq</p>
+          <p class="project-link"><a href="https://github.com/Xcaliburns/ExpressVoitures" target="_blank" rel="noopener noreferrer">Code source</a> · <a href="https://www.youtube.com/watch?v=Ywbd_VYMEDo" target="_blank" rel="noopener noreferrer">Vidéo de soutenance</a></p>
         </div>
 
         <div class="project">
-          <h3>🌐 Application React / Node.js</h3>
-          <p class="project-description">
-            Projet final Wild Code School : application web complète full-stack avec React, Express et MongoDB. 
-            Gestion d'utilisateurs et documentation technique complète.
-          </p>
-          <p class="technologies"><strong>Technologies :</strong> React, Express, MongoDB, JWT</p>
+          <h3>Site Kootoapin Studio</h3>
+          <p class="project-description">Le site de mon studio, migré vers Astro. Il héberge une application temps réel connectée au chat Twitch et trois applications éducatives pour enfants.</p>
+          <p class="technologies"><strong>Technologies :</strong> Astro, TypeScript, JavaScript, Supabase, PostgreSQL, WebSocket, Cloudflare Pages</p>
+          <p class="project-link"><a href="https://kootoapin-studio.pages.dev/" target="_blank" rel="noopener noreferrer">Voir le site</a></p>
         </div>
+
+        <p class="other-projects">
+          D'autres projets .NET (API REST, base de données, tests, débogage) sont présentés sur <router-link to="/projects">la page Projets</router-link>,
+          avec leurs vidéos de soutenance. Tout le code est sur
+          <a href="https://github.com/Xcaliburns" target="_blank" rel="noopener noreferrer">GitHub</a>.
+        </p>
       </section>
 
       <section class="cv-section">
