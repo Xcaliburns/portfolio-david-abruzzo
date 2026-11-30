@@ -27,11 +27,7 @@
     <ol class="project-list">
       <ProjectCard v-for="project in visibleProjects" :key="project.id" :project="project" />
     </ol>
-
-    <p class="more">
-      Tout le code est sur <a href="https://github.com/Xcaliburns" target="_blank" rel="noopener noreferrer">GitHub</a>,
-      et les soutenances sur <a href="https://www.youtube.com/@davidabruzzo7327" target="_blank" rel="noopener noreferrer">YouTube</a>.
-    </p>
+   
   </section>
 </template>
 
