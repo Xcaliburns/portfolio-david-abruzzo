@@ -11,9 +11,9 @@
     <footer class="site-footer">
       <p>
         David Abruzzo. Site écrit avec Vue 3, TypeScript et Vite.
-      </p>
-      <a href="https://www.akrealities.com/">Studio de réalité virtuelle, XR et 3D · Moselle</a>
-        
+      
+      <a href="https://www.akrealities.com/">Les copains : Studio de réalité virtuelle, XR et 3D · Moselle</a>
+       </p> 
     </footer>
   </div>
 </template>
