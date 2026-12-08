@@ -12,6 +12,8 @@
       <p>
         David Abruzzo. Site écrit avec Vue 3, TypeScript et Vite.
       </p>
+      <a href="https://www.akrealities.com/" target="_blank" rel="noopener noreferrer"></a>
+        
     </footer>
   </div>
 </template>
